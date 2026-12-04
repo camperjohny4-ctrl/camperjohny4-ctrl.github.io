@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Threat-Modelling a Bitcoin Casino Deposit: Who Sees What</title>
+<style>body{max-width:760px;margin:40px auto;padding:0 16px;font:17px/1.6 system-ui,sans-serif;color:#222}h1{line-height:1.25}a{color:#0a58ca}</style>
+</head>
+<body>
+<h1>Threat-Modelling a Bitcoin Casino Deposit: Who Sees What</h1>
+<p>Security people rarely start with a tool. They start with a question: private from whom? Applying that habit to a single Bitcoin deposit makes the word &quot;anonymous&quot; easier to reason about, because the answer changes depending on which observer you have in mind. There are at least three observers, and each one sees something different.</p>
+<h3>Observer one: anyone reading the public chain</h3>
+<p>An on-chain deposit is a transaction like any other. Amounts, addresses and timestamps are permanently visible to anyone running a node or opening a block explorer. No name is attached, but chain-analysis firms specialize in clustering addresses. A single link between an address and an identity, such as an exchange withdrawal, a reused address or a public donation, can expose a much wider history. Pseudonymous is the accurate term here. Anonymous overstates it.</p>
+<h3>Observer two: the payment route</h3>
+<p>The comparison of Lightning vs on-chain Bitcoin casino deposits matters mostly for this observer. A Lightning payment generally does not appear as its own transaction on the base chain, so a passive chain watcher sees less. That is not the same as invisibility. Channel openings and closings are on-chain events, the invoice gives the recipient what it needs to settle, and routing nodes see fragments of the path. Wallet choice, node setup and channel liquidity also affect what leaks and what fails. Whether a given platform accepts Lightning at all, and how it credits those payments, should be confirmed on its current payment page rather than assumed.</p>
+<h3>Observer three: the platform you pay</h3>
+<p>This observer is the one most often forgotten, and it usually sees the most. Whatever the network hides from outsiders, the receiving service knows the deposit address it generated, the amount, the time and the account it credited. It may also log IP addresses, device details and session history. On top of that sits policy: operators commonly reserve the right to request identity documents or information about the source of funds, often at withdrawal or during an account review, and those terms can change. Any notion of an anonymous crypto casino in Canada therefore has to be split in two, because wallet-level privacy and account-level verification are separate questions answered by different parties.</p>
+<p>It helps to read an explainer on <a href="https://anonymous-bitcoin-casino.ca/">what “anonymous” means at a Bitcoin casino</a> alongside a specific platform's terms, since the explainer describes the layers in general and the terms show which ones that operator actually applies.</p>
+<h3>Putting the model together</h3>
+<p>Lay the three observers side by side and the marketing word breaks into precise claims: what the chain shows, what the route reveals and what the account records. A deposit can be fairly discreet toward the first observer while being fully identified to the third. The legal question sits beside the technical one rather than being settled by it: online gambling is for adults only, and what is permitted differs from one province or territory to the next.</p>
+<p>Asking &quot;from whom?&quot; will not make a payment private. It does make it easier to read a privacy promise for what it actually covers.</p>
+</body>
+</html>
